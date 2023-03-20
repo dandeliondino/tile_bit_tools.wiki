@@ -1,7 +1,7 @@
-### From the Godot Asset Library:
+### From the Godot Asset Library
 *TileBitTools is pending review on the Godot Asset Library. This Readme will be updated with a link once it is available for download.*
 
-### From Github:
+### From Github
 1. Go to Releases (right side of this page) to download the latest stable version.
 2. Unzip and move the `addons/tile_bit_tools` folder to your project
 3. Go to Project Settings -> Plugins and enable TileBitTools
