@@ -1,3 +1,4 @@
+### Edit a template
 1. **Select tiles** 
     - Even if you are not planning to edit them, at least one normal (non-alternative) tile must be selected to open TileBitTools
 2. **Select template**
@@ -10,6 +11,11 @@
     - Save folder - this cannot be changed from within TileBitTools
     - Saved terrain data cannot be edited inside of TileBitTools. You can use the advanced techniques below to edit the files manually. But it may be easier to simply apply the template to tiles, make edits, then save as a new user template. The old template can then be deleted.
 5. **Press `Save`**
+
+### Delete a template
+1. Select tiles
+2. Select template
+3. Click the `Delete` button (top-right of the template preview image)
 
 ### Advanced edits
 - User templates can be moved from one user folder to another manually in the file system.
