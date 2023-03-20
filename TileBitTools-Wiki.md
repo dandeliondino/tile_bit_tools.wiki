@@ -1,0 +1,2 @@
+- See the TileBitTools [README](https://github.com/dandeliondino/tile_bit_tools) for description, features and credits
+- See individual topics in the sidebar
